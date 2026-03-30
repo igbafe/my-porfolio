@@ -6,7 +6,7 @@ import dynamic from "next/dynamic";
 const RecentProjects = () => {
   const PinContainer = dynamic(
     () => import("./ui/3d-pin").then((mod) => mod.PinContainer),
-    { ssr: false }
+    { ssr: false },
   );
 
   return (
@@ -21,7 +21,12 @@ const RecentProjects = () => {
             key={id}
             className="lg:min-h-[32.5rem] h-[32rem] sm:h-[41rem] flex flex-col items-center justify-center sm:w-[440px] max-w-[440px] w-[80vw]"
           >
-            <PinContainer title={link} href={link}>
+            <PinContainer
+              title={link}
+              href={link}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <div className="relative flex items-center justify-center sm:w-[440px] w-[80vw] overflow-hidden sm:h-[40vh] h-[30vh] mb-10">
                 <div className="relative w-full h-full overflow-hidden lg:rounded-3xl bg-[#13162d]">
                   <img src="/bg.png" alt="bg-img" />

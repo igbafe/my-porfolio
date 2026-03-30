@@ -8,15 +8,13 @@ const Process = () => {
   return (
     <section className="w-full py-20" id="approach">
       <h1 className="heading">
-        My <span className="text-purple"> approach</span>
+        How I <span className="text-purple"> ship real impact</span>
       </h1>
       <div className="my-20 flex flex-col lg:flex-row items-center justify-center gap-4">
         <Card
-          title="Planning & Strategy"
+          title="Deep Dive & Strategy"
           icon={<AceternityIcon order="Phase 1" />}
-          description="We'll collaborate to map out your website's goals, target audience, 
-          and key functionalities. We'll discuss things like site structure, 
-          navigation, and content requirements."
+          description="I start by understanding the real business problem and user needs — the same way I did with insurance operations at Linkage Assurance."
         >
           <CanvasRevealEffect
             animationSpeed={5.1}
@@ -24,11 +22,9 @@ const Process = () => {
           />
         </Card>
         <Card
-          title="Development & Progress Update"
+          title="Architecture & Development"
           icon={<AceternityIcon order="Phase 2" />}
-          description="Once we agree on the plan, I cue my lofi playlist and dive into
-          coding. From initial sketches to polished code, I keep you updated
-          every step of the way."
+          description="I design clean, scalable full-stack solutions with React, Next.js, Node.js, NestJS and SQL — then build and update you with working features every step."
         >
           <CanvasRevealEffect
             animationSpeed={3}
@@ -41,11 +37,9 @@ const Process = () => {
           />
         </Card>
         <Card
-          title="Development & Launch"
+          title="Ship & Support"
           icon={<AceternityIcon order="Phase 3" />}
-          description="This is where the magic happens! Based on the approved design, 
-          I'll translate everything into functional code, building your website
-          from the ground up."
+          description="I deliver production-grade code under real deadlines, monitor performance, and provide ongoing support so the software keeps working perfectly."
         >
           <CanvasRevealEffect
             animationSpeed={3}

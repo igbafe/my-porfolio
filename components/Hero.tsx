@@ -28,18 +28,20 @@ const Hero = () => {
       <div className="flex justify-center relative my-20 z-10">
         <div className="max-w-[89vw] md:max-w-2xl lg:max-w-[60vw] flex flex-col items-center justify-center ">
           <h2 className="uppercase tracking-widest text-xs text-center text-blue-100 max-w-80">
-            Dynamic Web Magic With Next.js
+            Hi, I&apos;m Peter Igbafe • Full Stack Developer &amp; IT Systems
+            Specialist
           </h2>
           <TextGenerateEffect
             className="text-center text-[40px] md:text-5xl lg:text-6xl"
-            words="Transforming Concepts Into Seamless User Experiences"
+            words="Shipping production-grade applications that solve real business problems"
           />
           <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl">
-            Hi, I&apos;m Simon-Peter, a Next.js Developer based in Nigeria
+            Full Stack Developer building scalable solutions with React,
+            Next.js, Node.js, and NestJS.
           </p>
           <ScrollLink link="#projects">
             <MagicButton
-              title="Show my work"
+              title="See what I've shipped"
               icon={<FaLocationArrow />}
               position="right"
               otherClasses="text-lg"
